@@ -1,0 +1,8 @@
+from tkinter import *
+
+window - Tk()
+window.geometry('250x200')
+
+label = Label(window,text="Hellow World")
+
+window.mainloop()
